@@ -129,7 +129,6 @@
 *://*.dz-x.net/*
 *://*.eastwriting.com/*
 *://*.edianyun.com/*
-*://*.edition-eltern.com/*
 *://*.edoghaitao.com/*
 *://*.eeyyoo.com.cn/*
 *://*.enkj.com/*
@@ -708,7 +707,6 @@
 *://www.163.com/dy/article/*
 *://www.1984w.com/*
 *://www.1itao.com/*
-*://www.218900.com/*
 *://www.21ic.com/*
 *://www.2265.com/*
 *://www.23cpc.com/*
@@ -811,7 +809,6 @@
 *://www.easyatm.com.tw/*
 *://www.easyhaitao.com/*
 *://www.ecig100.com/*
-*://www.eeq8.com/*
 *://www.ejdz.cn/*
 *://www.enjing.com/*
 *://www.essayzhidao.com/*
@@ -878,7 +875,6 @@
 *://www.lohine.com/*
 *://www.lunwentop.net/*
 *://www.lxws.net/*
-*://www.lzbxgmjj.com/*
 *://www.macaodaily.com/*
 *://www.mail-qq.com/*
 *://www.maill.com.cn/*
@@ -886,7 +882,6 @@
 *://www.miliol.org/*
 *://www.mintcx.com/*
 *://www.mlook.mobi/*
-*://www.mofish.work/*
 *://www.mscto.com/*
 *://www.muzijie.com/*
 *://www.mxj.com.cn/*
