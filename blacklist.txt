@@ -351,7 +351,6 @@
 *://*.systemcity.cn/*
 *://*.szmall.com/*
 *://*.taijulianmeng.com/*
-*://*.taishengworld.com/*
 *://*.taobao49.com/*
 *://*.taocms.org/*
 *://*.tbganhuo.com/*
@@ -688,7 +687,6 @@
 *://tw.phonecardsoftware.com/*
 *://ub4.com/*
 *://ubuntuqa.com/*
-*://ukcarbulbs.com/*
 *://union-click.jd.com/*
 *://uqseo.com/*
 *://wap.yesky.com/*
@@ -849,7 +847,6 @@
 *://www.hui-chao.com/*
 *://www.hwupsd.com/*
 *://www.i5seo.com/*
-*://www.icangshu111.com/*
 *://www.icode9.com/*
 *://www.ihantian.com/*
 *://www.il-shop.cn/*
@@ -1017,7 +1014,6 @@
 *://www.yuedidai.com/*
 *://www.yunpanjingling.com/*
 *://www.yunsijia.com/*
-*://www.zalou.cn/*
 *://www.zaojiance.net/*
 *://www.zgxnjc.com/*
 *://www.zhangshengrong.com/*
