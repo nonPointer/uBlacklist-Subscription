@@ -30,7 +30,6 @@
 *://*.52sbl.cn/*
 *://*.61655.app/*
 *://*.8848hr.com/*
-*://*.91wuxi.com/*
 *://*.97444.cn/*
 *://*.9idudu.com/*
 *://*.a5vpn.com/*
@@ -111,7 +110,6 @@
 *://*.ddosi.org/*
 *://*.dealmoon.co.uk/top/*
 *://*.debian8.com/*
-*://*.dedeapps.com/*
 *://*.devicesfaq.com/*
 *://*.devicetests.com/*
 *://*.dongchedi.com/tag/*
@@ -163,7 +161,6 @@
 *://*.guangdiu.com/*
 *://*.guidecycle.net/*
 *://*.guidlings.com/*
-*://*.guoguofen.com/*
 *://*.gzhttp.com/*
 *://*.hackernews.cc/*
 *://*.haoshangbang.net/*
@@ -730,7 +727,6 @@
 *://www.7sebook.com/*
 *://www.800400.net/*
 *://www.809505.com/*
-*://www.80caijing.com/*
 *://www.912688.com/*
 *://www.92aliyun.com/*
 *://www.9999ktv.com/*
@@ -901,7 +897,6 @@
 *://www.padh.net/*
 *://www.paloma.cn/*
 *://www.pantianxia.com/*
-*://www.pck777.com/*
 *://www.pconline.com.cn/3g/*
 *://www.pconline.com.cn/other_pic*
 *://www.pcpc.me/*
@@ -996,7 +991,6 @@
 *://www.xinnet.com/xinzhi/*
 *://www.xiqb.com/*
 *://www.xitongcheng.com/*
-*://www.xpj665577.com/*
 *://www.xsjphoto.com/*
 *://www.xspdf.com/*
 *://www.xz7.com/*
