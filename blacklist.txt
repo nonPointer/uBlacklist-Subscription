@@ -17,7 +17,6 @@
 *://*.226.195/*
 *://*.2maka.com/*
 *://*.300m-team.com/*
-*://*.361shipin.com/*
 *://*.361t.org/*
 *://*.365seal.com/*
 *://*.369369.xyz/*
@@ -322,7 +321,6 @@
 *://*.shopwtn.com/*
 *://*.shoujishu.com/*
 *://*.showmetech.com.br/*
-*://*.shtaxi.com/*
 *://*.shyaki.com/*
 *://*.sirhow.com/*
 *://*.sjzjgbj.com/*
@@ -370,7 +368,6 @@
 *://*.toutiao.com/search/*
 *://*.toutiao.com/search?keyword=*
 *://*.toutiao.io/*
-*://*.tpyyes.com/*
 *://*.tspweb.com/*
 *://*.tumblr.com/*
 *://*.tumpik.com/*
@@ -547,7 +544,6 @@
 *://flyzyblog.com/*
 *://flyzyblog.net/*
 *://g.penzai.com/*
-*://ggchewl.com/*
 *://giskaa.com/*
 *://github-wiki-see.page/*
 *://github.com/qyyd5g/*
@@ -559,7 +555,6 @@
 *://hzhcontrols.com/*
 *://iask.sina.com.cn/*
 *://iknow.baidu.com/search?word=*
-*://ilvruan.com/*
 *://investfundhjl.web.app/*
 *://it.wenda123.org/*
 *://item.jd.com/*
@@ -761,7 +756,6 @@
 *://www.bunian.cn/*
 *://www.caanet.org.cn/*
 *://www.cambridgeesolchina.org/*
-*://www.cangningmucai.com/*
 *://www.captainbed.net/*
 *://www.carousell.com.hk/*
 *://www.cbedai.net/*
@@ -916,7 +910,6 @@
 *://www.qqxmail.com/*
 *://www.quanmaimai.com/*
 *://www.quanmama.com/*
-*://www.qxqpw.net/*
 *://www.rejoiceblog.com/*
 *://www.right.com.cn/FORUM/search.php?*
 *://www.ruan8.com/*
@@ -952,7 +945,6 @@
 *://www.tl80.cn/*
 *://www.tmall.com/*
 *://www.tongfengqu.com/*
-*://www.tpyyes.com/*
 *://www.tspweb.com/*
 *://www.tuocheng.cc/*
 *://www.twblogs.net/*
@@ -1007,7 +999,6 @@
 *://www.yuanmacha.com/*
 *://www.yuedidai.com/*
 *://www.yunpanjingling.com/*
-*://www.yunsijia.com/*
 *://www.zaojiance.net/*
 *://www.zgxnjc.com/*
 *://www.zhangshengrong.com/*
